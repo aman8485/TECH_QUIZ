@@ -55,7 +55,7 @@ const App = () => {
 
 <Route path="/dashboard" element ={
   <RequireAuth>
-    <Dashboardpage/>
+    <DashboardPage/>
   </RequireAuth>
 }
 />
